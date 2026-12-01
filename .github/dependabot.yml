@@ -1,5 +1,6 @@
 # Dependabot version updates. Security updates for vulnerable dependencies
-# come from the organization setting; they use the assignees below too.
+# come from the organization setting; they use the assignees below too and
+# are grouped into one PR per ecosystem (*-security groups, saves Actions minutes).
 # Blocks per repository type: docs/repo-types.md in hxs-repo-template.
 version: 2
 updates:
@@ -12,5 +13,8 @@ updates:
       default-days: 14
     assignees: [hxs-sma]
     groups:
+      github_actions-security:
+        applies-to: security-updates
+        patterns: ["*"]
       github_actions:
         patterns: ["*"]
