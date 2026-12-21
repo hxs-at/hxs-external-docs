@@ -4,7 +4,7 @@ This guide explains the main features of the AI platform that HXS runs for your 
 
 Your company decides which models and features are enabled. Some parts of this guide may therefore be missing or named differently for you. Features that are not enabled everywhere are marked as such.
 
-*As of Open WebUI 0.14.3, December 2026. Some screenshots still show an older version, where the menus may look slightly different.*
+*As of Open WebUI 0.14.3, December 2026. The screenshots come from a demo environment with sample data; your models and menu entries may look slightly different.*
 
 *Deutsche Fassung: [Anleitung](anleitung.md).* The screenshots show the German interface; the buttons are in the same places in English.
 
@@ -52,9 +52,8 @@ The **+** on the left of the input field gives you everything else for the curre
 - **Tools**: the model's extra tools (e.g. PowerPoint, e-mail; they are already selected) and, if enabled, **Connectors** such as Microsoft 365 or Jira & Confluence (section 5)
 - **Image** (image generation) and **Web Search**: switches for this chat
 - **Unmasked**: switch for the masking of personal data, only for models with masking (section 15)
-- **Tool Permissions** (at the top, if offered): whether the AI uses tools without asking or asks for your approval before each call
 
-![The plus menu at the input field (older version: "Add Context" is now called "Attachments")](images/schalter-eingabefeld.png)
+![The plus menu at the input field: upload, capture, attachments, tools, Unmasked, image, web search](images/schalter-eingabefeld.png)
 
 ### Files & Tools (important for files)
 
@@ -62,7 +61,7 @@ The **+** on the left of the input field gives you everything else for the curre
 
 **Files & Tools** is usually already switched on for the models. The **cloud icon** at the input field shows whether it is active. If it does not say *Files & Tools*, click the cloud icon and select it; you can also switch it off there for a chat. In a narrow window you find this choice in the **+** menu under **Machine**.
 
-![Files & Tools: cloud icon at the input field](images/terminal-auswahl.png)
+![Files & Tools: choice at the cloud icon in the input field](images/terminal-auswahl.png)
 
 ### Difference from ChatGPT
 
@@ -146,6 +145,8 @@ Drag a file into the chat window or attach it with the **plus icon**. PDF, Word,
 2. A separate window (pop-up) opens with your OneDrive and the SharePoint sites. The first time, sign in with your work account if asked.
 3. Select one or more files and confirm. They appear in the chat like attached files.
 
+![Plus menu → Attachments: Microsoft OneDrive is here](images/anhaenge-onedrive.png)
+
 Good to know:
 
 - You only see files that you are allowed to open in OneDrive or SharePoint.
@@ -165,6 +166,8 @@ With the **Microsoft 365** connector the AI looks up your own mail, your calenda
 2. The first time, clicking it takes you to the Microsoft sign-in (in a new tab or window). Sign in with your work account and confirm.
 3. After that you can select Microsoft 365 in the **Tools** menu. Switch it on there for each chat that needs it.
 
+![Plus menu → Tools: Microsoft 365 under Connectors](images/werkzeuge-konnektoren.png)
+
 The platform renews the sign-in by itself. If you are asked again (e.g. after a long break or a password change), simply sign in again.
 
 > Examples:
@@ -182,7 +185,7 @@ Good to know:
 
 ### Jira and Confluence
 
-*Only for companies with Atlassian Cloud, if enabled.* The **Jira & Confluence** connector in the **Tools** menu works like Microsoft 365: the first time you sign in with your Atlassian account, after that the AI works with your Atlassian rights. It can also **write**, i.e. create tickets or change Confluence pages. Check what it is about to create before you confirm; with the **Tool Permissions** in the **+** menu (if offered) you can have every call confirmed first.
+*Only for companies with Atlassian Cloud, if enabled.* The **Jira & Confluence** connector in the **Tools** menu works like Microsoft 365: the first time you sign in with your Atlassian account, after that the AI works with your Atlassian rights. It can also **write**, i.e. create tickets or change Confluence pages. So say exactly what it should create or change, and check the result in Jira or Confluence.
 
 > Example: *Show me my open Jira tickets with priority High.*
 
@@ -209,19 +212,51 @@ Everyone can **use** assistants and templates; **creating and sharing** them is 
 
 ### Automations: prompts on a schedule
 
-An automation sends a prompt to a model at fixed times, e.g. every Monday at 8 am. The answer lands in a chat that you read later.
+An automation sends a prompt to a model at fixed times, for example every Monday at 8 am. The answer lands in a chat that you read whenever it suits you. This gives you recurring research, summaries or reminders without having to think of them each time.
 
-1. Open **Automations** in the sidebar on the left.
-2. **Create with chat** (you describe what should happen and the AI sets up the automation) or **Create manually** (enter name, prompt, model and schedule yourself). The schedule can differ between weekdays and weekends and can have an end date.
-3. **Run now** tries the automation straight away.
+**Creating one:**
 
-> Example: *Research on the web the most important news about electric mobility in Austria from the last week and summarise it in 5 points with sources.* (every Monday, 8 am)
+1. Open **Automations** in the sidebar on the left and click **+** at the top right.
+2. **Create with chat**: you describe in a chat what should happen and how often ("Send me a weekly review every Monday at 8 am about …"), and the AI sets up the automation for you.
+   **Create manually**: you fill in the form yourself.
+3. Check the details and save.
 
-Good to know:
+![Automations: overview with three examples and the menu "Create with chat" / "Create manually"](images/automatisierungen.png)
+
+**The fields in the form:**
+
+| Field | Meaning |
+|---|---|
+| **Schedule** | From when, how often (daily, weekly, monthly …), on which days and at what time. Weekdays and weekends can have different times. |
+| **Expires** | Optional: the date from which the automation stops running, e.g. at the end of a project. |
+| **Prompt** | The instruction sent to the model each time. Write it as you would type it in the chat. |
+| **Model** | Which model answers. For research with web search the fast models are usually enough. |
+| **Destination** | **New chat** (each run in a chat of its own) or **Ongoing chat** (all runs one below the other in one chat, good for tracking changes). |
+| **Status** | Switch it on and off without deleting it, e.g. during your holiday. |
+
+The **▷** button (*Run now*) at the top right tries an automation straight away. **Run history** shows when it ran and whether it worked.
+
+![An automation in detail: schedule, prompt, model and destination](images/automatisierung-editor.png)
+
+**Ideas for automations:**
+
+> **Weekly review** (Mondays, 8 am): *Research on the web the most important news about electric mobility in Austria from the last week and summarise it in 5 points with sources.*
+
+> **Industry news in the morning** (Monday to Friday, 7:30 am): *Find the three most important news items from yesterday in the Austrian construction industry and summarise each in two sentences with the source.*
+
+> **Daily summary** (weekdays, 4 pm): *Summarise today's press releases from [company/authority] and highlight everything that concerns our industry.*
+
+> **Monthly reminder** (on the 1st of the month, 9 am): *Remind me in a friendly way to submit my travel expense report for last month, and give me a short checklist of the receipts I need.*
+
+> **Law and standards monitor** (weekly): *Have there been any changes to [law/standard] since last week? If not, only answer "No changes".*
+
+**Good to know:**
 
 - Each person can have up to **5 automations**, running at most **once an hour**.
-- Each run costs about as much as a normal question with tools.
+- Each run costs about as much as a normal question with tools. An automation that runs every working day is about 20 questions a month.
+- The automation runs on the server, even when your computer is off. You find the result in your chats.
 - An automation uses the tools of the **model** it runs on, not the switches from a chat. A morning briefing from mail and calendar therefore needs an assistant with Microsoft 365 added (ask your power users or your IT department).
+- Say in the prompt what the result is for and how long it should be. A prompt that works well in a single chat also works well in an automation.
 
 ### Calendar
 
@@ -233,7 +268,7 @@ Under **Calendar** in the sidebar you enter your own appointments and reminders 
 2. Describe the image you want as precisely as possible: subject, style, colours, format.
 - Editing: attach an image and describe what should change ("white background", "remove the logo").
 
-> Example: *Create a friendly, modern cover image for a newsletter about spring cycling, flat illustration, colours green and white, landscape format.*
+> Example: *Create an image: a modern, bright office with a view of Vienna's city centre, a laptop on the desk, a friendly atmosphere.*
 
 ![Generated image in the chat](images/bild-erstellen.png)
 
@@ -319,7 +354,11 @@ What is masked: names, e-mail addresses, phone numbers, IBANs, credit card numbe
 - 🔒 **Masked: 2 names, 1 e-mail address**: this was replaced in your last message. The token figures follow on the same line (section 16).
 - 🔒 **Masking on, nothing found**: there was nothing to mask in your last message. Names from earlier messages stay masked; they are just no longer counted.
 - 🔓 **Masking off for this chat**: you have switched on *Unmasked* (see below).
-- Click the line to expand it: it lists every masked value with the reason, e.g. *name "Sabine Hofbauer": detected, confidence 85 %, German*. This shows you what was replaced and what was not.
+- Click the line to expand it: it lists every masked value with the reason, e.g. *name "Anna Bauer": detected, confidence 85 %, German*. This shows you what was replaced and what was not.
+
+![Answer with the status line: masked 1 name, 1 e-mail address](images/maskierung-statuszeile.png)
+
+![Expanded status line with every masked value](images/maskierung-details.png)
 
 **Switching masking off for one chat: the "Unmasked" switch**
 
@@ -338,6 +377,8 @@ Below a masked answer there is a button with a closed lock: **Masking Wrong?**. 
 - the answer was worse because of the masking.
 
 Only **where** the spot is in your chat is stored, never the value itself. HXS uses this to improve recognition. After you report, a 💬 appears in the status line.
+
+![The "Masking Wrong?" dialog](images/maskierung-feedback.png)
 
 **Limits:**
 

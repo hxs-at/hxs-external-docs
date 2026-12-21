@@ -4,7 +4,7 @@ Diese Anleitung erklärt die wichtigsten Funktionen der KI-Plattform, die HXS f�
 
 Welche Modelle und Funktionen bei Ihnen freigeschaltet sind, legt Ihr Unternehmen fest. Einzelne Punkte dieser Anleitung können daher bei Ihnen fehlen oder anders benannt sein. Funktionen, die nicht überall freigeschaltet sind, sind in der Anleitung als solche gekennzeichnet.
 
-*Stand: Open WebUI 0.14.3, Dezember 2026. Einige Screenshots zeigen noch eine ältere Version; die Menüs können dort etwas anders aussehen.*
+*Stand: Open WebUI 0.14.3, Dezember 2026. Die Screenshots stammen aus einer Demo-Umgebung mit Beispieldaten; bei Ihnen können Modelle und Menüeinträge etwas anders aussehen.*
 
 *English version: [User guide](guide.md).*
 
@@ -52,9 +52,8 @@ Welche Modelle und Funktionen bei Ihnen freigeschaltet sind, legt Ihr Unternehme
 - **Werkzeuge**: die Zusatzwerkzeuge des Modells (z. B. PowerPoint, E-Mail; sie sind schon ausgewählt) und, falls freigeschaltet, **Konnektoren** wie Microsoft 365 oder Jira & Confluence (Abschnitt 5)
 - **Bild** (Bildgenerierung) und **Websuche**: Schalter für diesen Chat
 - **Unmasked**: Schalter für die Maskierung personenbezogener Daten, nur bei Modellen mit Maskierung (Abschnitt 15)
-- **Werkzeug-Berechtigungen** (ganz oben, falls angeboten): ob die KI Werkzeuge ohne Nachfrage nutzt oder vor jedem Aufruf um Ihre Bestätigung bittet
 
-![Das Plus-Menü am Eingabefeld (ältere Version: "Add Context" heißt jetzt "Anhänge")](images/schalter-eingabefeld.png)
+![Das Plus-Menü am Eingabefeld: Hochladen, Aufnahme, Anhänge, Werkzeuge, Unmasked, Bild, Websuche](images/schalter-eingabefeld.png)
 
 ### Dateien & Werkzeuge (wichtig für Dateien)
 
@@ -62,7 +61,7 @@ Welche Modelle und Funktionen bei Ihnen freigeschaltet sind, legt Ihr Unternehme
 
 In der Regel ist **Dateien & Werkzeuge** bei den Modellen schon eingeschaltet. Am **Wolken-Symbol** am Eingabefeld sehen Sie, ob es aktiv ist. Steht dort nicht *Dateien & Werkzeuge*, klicken Sie auf das Wolken-Symbol und wählen es aus; dort schalten Sie es für einen Chat auch wieder aus. Ist das Fenster schmal, finden Sie diese Auswahl im **+**-Menü unter **Rechner**.
 
-![Dateien & Werkzeuge: Wolken-Symbol am Eingabefeld](images/terminal-auswahl.png)
+![Dateien & Werkzeuge: Auswahl am Wolken-Symbol im Eingabefeld](images/terminal-auswahl.png)
 
 ### Unterschied zu ChatGPT
 
@@ -146,6 +145,8 @@ Ziehen Sie eine Datei ins Chatfenster oder hängen Sie sie über das **Plus-Symb
 2. Es öffnet sich ein eigenes Fenster (Pop-up) mit Ihrem OneDrive und den SharePoint-Seiten. Beim ersten Mal melden Sie sich dort mit Ihrem Firmenkonto an, falls Sie gefragt werden.
 3. Eine oder mehrere Dateien auswählen und bestätigen. Sie erscheinen im Chat wie angehängte Dateien.
 
+![Plus-Menü → Anhänge: hier liegt Microsoft OneDrive](images/anhaenge-onedrive.png)
+
 Gut zu wissen:
 
 - Sie sehen nur Dateien, die Sie auch in OneDrive bzw. SharePoint öffnen dürfen.
@@ -165,6 +166,8 @@ Mit dem Konnektor **Microsoft 365** fragt die KI Ihre eigenen Mails, Ihren Kalen
 2. Beim ersten Mal führt ein Klick darauf zur Microsoft-Anmeldung (in einem neuen Tab oder Fenster). Melden Sie sich mit Ihrem Firmenkonto an und bestätigen Sie.
 3. Danach ist Microsoft 365 im **Werkzeuge**-Menü auswählbar. Für jeden Chat, in dem Sie es brauchen, schalten Sie es dort ein.
 
+![Plus-Menü → Werkzeuge: Microsoft 365 unter Konnektoren](images/werkzeuge-konnektoren.png)
+
 Die Plattform erneuert die Anmeldung von selbst. Werden Sie doch wieder gefragt (z. B. nach längerer Pause oder einer Passwortänderung), melden Sie sich einfach erneut an.
 
 > Beispiele:
@@ -182,7 +185,7 @@ Gut zu wissen:
 
 ### Jira und Confluence
 
-*Nur für Unternehmen mit Atlassian Cloud, wenn es freigeschaltet ist.* Der Konnektor **Jira & Confluence** im **Werkzeuge**-Menü funktioniert wie Microsoft 365: Beim ersten Mal melden Sie sich mit Ihrem Atlassian-Konto an, danach arbeitet die KI mit Ihren Atlassian-Rechten. Sie kann auch **schreiben**, also Tickets anlegen oder Confluence-Seiten ändern. Prüfen Sie, was sie anlegen soll, bevor Sie es bestätigen; über die **Werkzeug-Berechtigungen** im **+**-Menü (falls angeboten) lassen Sie sich jeden Aufruf vorher bestätigen.
+*Nur für Unternehmen mit Atlassian Cloud, wenn es freigeschaltet ist.* Der Konnektor **Jira & Confluence** im **Werkzeuge**-Menü funktioniert wie Microsoft 365: Beim ersten Mal melden Sie sich mit Ihrem Atlassian-Konto an, danach arbeitet die KI mit Ihren Atlassian-Rechten. Sie kann auch **schreiben**, also Tickets anlegen oder Confluence-Seiten ändern. Sagen Sie deshalb genau, was sie anlegen oder ändern soll, und prüfen Sie das Ergebnis in Jira bzw. Confluence.
 
 > Beispiel: *Zeig mir meine offenen Jira-Tickets mit Priorität Hoch.*
 
@@ -209,19 +212,51 @@ Assistenten und Vorlagen **verwenden** alle; **anlegen und teilen** dürfen in d
 
 ### Automatisierungen: Prompts nach Zeitplan
 
-Eine Automatisierung schickt einen Prompt zu festen Zeiten an ein Modell, z. B. jeden Montag um 8 Uhr. Die Antwort landet in einem Chat, den Sie später lesen.
+Eine Automatisierung schickt einen Prompt zu festen Zeiten an ein Modell, zum Beispiel jeden Montag um 8 Uhr. Die Antwort landet in einem Chat, den Sie lesen, wann es Ihnen passt. So bekommen Sie wiederkehrende Recherchen, Zusammenfassungen oder Erinnerungen, ohne jedes Mal daran denken zu müssen.
 
-1. Links in der Seitenleiste **Automatisierungen** öffnen.
-2. **Mit Chat erstellen** (Sie beschreiben, was passieren soll, und die KI legt die Automatisierung an) oder **Manuell erstellen** (Name, Prompt, Modell, Zeitplan selbst eintragen). Der Zeitplan kann werktags anders sein als am Wochenende und ein Enddatum haben.
-3. Mit **Jetzt ausführen** probieren Sie die Automatisierung sofort aus.
+**Anlegen:**
 
-> Beispiel: *Recherchiere im Web die wichtigsten Neuigkeiten zum Thema Elektromobilität in Österreich aus der letzten Woche und fasse sie in 5 Punkten mit Quellen zusammen.* (jeden Montag, 8 Uhr)
+1. Links in der Seitenleiste **Automatisierungen** öffnen und oben rechts auf **+** klicken.
+2. **Mit Chat erstellen**: Sie beschreiben in einem Chat, was passieren soll und wie oft ("Schick mir jeden Montag um 8 Uhr einen Wochenrückblick zu …"), und die KI legt die Automatisierung für Sie an.
+   **Manuell erstellen**: Sie füllen das Formular selbst aus.
+3. Prüfen Sie die Angaben und speichern Sie.
 
-Gut zu wissen:
+![Automatisierungen: Übersicht mit drei Beispielen und dem Menü "Mit Chat erstellen" / "Manuell erstellen"](images/automatisierungen.png)
+
+**Die Angaben im Formular:**
+
+| Feld | Bedeutung |
+|---|---|
+| **Zeitplan** | Ab wann, wie oft (täglich, wöchentlich, monatlich …), an welchen Tagen und um welche Uhrzeit. Werktags und am Wochenende können unterschiedliche Zeiten gelten. |
+| **Läuft ab** | Optional: Datum, ab dem die Automatisierung nicht mehr läuft, z. B. am Ende eines Projekts. |
+| **Prompt** | Die Anweisung, die jedes Mal an das Modell geht. Schreiben Sie sie so, als würden Sie sie im Chat eintippen. |
+| **Modell** | Welches Modell antwortet. Für Recherchen mit Websuche reichen meist die schnellen Modelle. |
+| **Ziel** | **Neuer Chat** (jeder Lauf ein eigener Chat) oder **Fortlaufender Chat** (alle Läufe in einem Chat untereinander, gut für Verläufe). |
+| **Status** | Ein- und ausschalten, ohne die Automatisierung zu löschen, z. B. im Urlaub. |
+
+Mit der Schaltfläche **▷** (*Jetzt ausführen*) oben rechts probieren Sie eine Automatisierung sofort aus. Unter **Verlauf der Durchläufe** sehen Sie, wann sie gelaufen ist und ob es geklappt hat.
+
+![Eine Automatisierung im Detail: Zeitplan, Prompt, Modell und Ziel](images/automatisierung-editor.png)
+
+**Ideen für Automatisierungen:**
+
+> **Wochenrückblick** (montags, 8 Uhr): *Recherchiere im Web die wichtigsten Neuigkeiten zum Thema Elektromobilität in Österreich aus der letzten Woche und fasse sie in 5 Punkten mit Quellen zusammen.*
+
+> **Branchen-News am Morgen** (Montag bis Freitag, 7:30 Uhr): *Suche die drei wichtigsten Nachrichten von gestern aus der österreichischen Baubranche und fasse jede in zwei Sätzen mit Quelle zusammen.*
+
+> **Tägliche Zusammenfassung** (werktags, 16 Uhr): *Fasse die heutigen Pressemitteilungen von [Firma/Behörde] zusammen und markiere alles, was unsere Branche betrifft.*
+
+> **Monatliche Erinnerung** (am 1. des Monats, 9 Uhr): *Erinnere mich freundlich daran, meine Reisekostenabrechnung für den letzten Monat abzugeben, und gib mir eine kurze Checkliste der nötigen Belege.*
+
+> **Gesetzes- und Normen-Monitor** (wöchentlich): *Gibt es seit letzter Woche Änderungen bei [Gesetz/Norm]? Wenn nein, antworte nur "Keine Änderungen".*
+
+**Gut zu wissen:**
 
 - Pro Person sind bis zu **5 Automatisierungen** möglich, höchstens **einmal pro Stunde**.
-- Jeder Lauf kostet ungefähr so viel wie eine normale Frage mit Werkzeugen.
+- Jeder Lauf kostet ungefähr so viel wie eine normale Frage mit Werkzeugen. Eine Automatisierung, die jeden Werktag läuft, sind rund 20 Fragen im Monat.
+- Die Automatisierung läuft auf dem Server, auch wenn Ihr Computer aus ist. Das Ergebnis finden Sie in Ihren Chats.
 - Eine Automatisierung nutzt die Werkzeuge des **Modells**, auf dem sie läuft, nicht die Schalter aus einem Chat. Für ein Morgen-Briefing aus Mails und Kalender braucht es daher einen Assistenten, in dem Microsoft 365 eingetragen ist (fragen Sie Ihre Power-User oder Ihre IT).
+- Schreiben Sie in den Prompt, wofür das Ergebnis gedacht ist und wie lang es sein soll. Ein Prompt, der für einen einzelnen Chat gut ist, ist auch für eine Automatisierung gut.
 
 ### Kalender
 
@@ -233,7 +268,7 @@ Unter **Kalender** in der Seitenleiste tragen Sie eigene Termine und Erinnerunge
 2. Das gewünschte Bild möglichst genau beschreiben: Motiv, Stil, Farben, Format.
 - Bearbeiten: Bild anhängen und beschreiben, was geändert werden soll ("Hintergrund weiß", "Logo entfernen").
 
-> Beispiel: *Erstelle ein freundliches, modernes Titelbild für einen Newsletter zum Thema Fahrradfrühling, flache Illustration, Farben Grün und Weiß, Querformat.*
+> Beispiel: *Erstelle ein Bild: ein modernes, helles Büro mit Blick auf die Wiener Innenstadt, Laptop auf dem Schreibtisch, freundliche Stimmung.*
 
 ![Erzeugtes Bild im Chat](images/bild-erstellen.png)
 
@@ -319,7 +354,11 @@ Maskiert werden: Namen, E-Mail-Adressen, Telefonnummern, IBANs, Kreditkartennumm
 - 🔒 **Maskiert: 2 Namen, 1 E-Mail-Adresse**: Das wurde in Ihrer letzten Nachricht ersetzt. Daneben stehen die Token-Zahlen (Abschnitt 16).
 - 🔒 **Maskierung aktiv, nichts erkannt**: In Ihrer letzten Nachricht war nichts zu maskieren. Namen aus früheren Nachrichten bleiben trotzdem maskiert, sie werden nur nicht mehr gezählt.
 - 🔓 **Maskierung für diesen Chat aus**: Sie haben den Schalter *Unmasked* eingeschaltet (siehe unten).
-- Ein Klick auf die Zeile klappt sie auf: Dort steht jeder maskierte Wert mit dem Grund, z. B. *Name „Sabine Hofbauer“: erkannt, Sicherheit 85 %, Deutsch*. So sehen Sie, was ersetzt wurde und was nicht.
+- Ein Klick auf die Zeile klappt sie auf: Dort steht jeder maskierte Wert mit dem Grund, z. B. *Name „Anna Bauer“: erkannt, Sicherheit 85 %, Deutsch*. So sehen Sie, was ersetzt wurde und was nicht.
+
+![Antwort mit Statuszeile: Maskiert: 1 Name, 1 E-Mail-Adresse](images/maskierung-statuszeile.png)
+
+![Aufgeklappte Statuszeile mit jedem maskierten Wert](images/maskierung-details.png)
 
 **Maskierung für einen Chat ausschalten: Schalter "Unmasked"**
 
@@ -338,6 +377,8 @@ Unter einer maskierten Antwort gibt es eine Schaltfläche mit geschlossenem Schl
 - die Antwort wegen der Maskierung schlechter war.
 
 Gespeichert wird nur, **wo** die Stelle in Ihrem Chat steht, nie der Wert selbst. HXS verbessert damit die Erkennung. Nach dem Melden erscheint in der Statuszeile ein 💬.
+
+![Dialog „Maskierung falsch?“](images/maskierung-feedback.png)
 
 **Grenzen:**
 
