@@ -50,7 +50,7 @@ All files of a share have one link. For different recipients with different file
 - **Link**: the end of the link. It is generated at random and should stay that way, so nobody can guess the link.
 - **Expiration**: how long the link works (section 4).
 - **Name and description**: a name for the share and a note the recipients see above the files (e.g. "Documents for our meeting on the 15th").
-- **Email recipients**: addresses the Fileshare sends the link to by e-mail. You can also leave the field empty and send the link yourself.
+- **Email recipients**: addresses the Fileshare sends the link to by e-mail. You can also leave the field empty and send the link yourself. A password is never part of this e-mail (section 4). Switch on **Restrict access to these recipients only** just for recipients who can sign in to the Fileshare (colleagues from your company): they then have to sign in. External recipients have no account and could not open the share.
 - **Security options**: password and maximum views (section 4).
 
 **Share** at the bottom uploads the files. For large files you see the progress in the list; keep the window open until the upload is done.
@@ -64,7 +64,7 @@ Then **Share ready** shows the link. The icons on the right of the field open th
 ![Create Share with the security options](images/freigabe-erstellen.png)
 
 - **Expiration**: number and unit (minutes, hours, days, weeks, months). The exact expiry date is shown below. After it the link stops working and the files are deleted. Your company sets the longest possible duration.
-- **Password protection**: with a password, only people with the link **and** the password see the files. **Generate** creates a strong password. Send the password through another channel than the link, e.g. by text message or phone.
+- **Password protection**: with a password, only people with the link **and** the password see the files. **Generate** creates a strong password. The password is not in the e-mail to the recipients. Send it through another channel than the link, e.g. by text message or phone.
 - **Maximum views**: after this many views the link stops working. Empty means unlimited.
 
 For confidential documents: a short expiry and a password.
@@ -100,8 +100,11 @@ If someone should send you files, for example a customer sending photos or docum
 1. **Chain icon** at the top right → **Reverse shares** (German: *Datei Anfrage*) → **Create**.
 2. Set the expiry, the **Max share size** and the **Max uses** (how often the link may be used to upload).
 3. Switch on **Send email notifications** if you want an e-mail as soon as something was uploaded.
-4. Switch off **Public access** if only you and the person uploading should see the files.
-5. **Create** and send the link to the person. They need no account.
+4. **Simple mode**: the person uploading only enters a name and a description. Without simple mode they can also set the expiry, a password and e-mail recipients, as for a normal share.
+5. Switch off **Public access** if only you and the person uploading should see the files.
+6. **Create** and send the link to the person. They need no account.
+
+**Caution:** simple mode **and** public access together make a share that anyone with the link can open, without a password, because the person uploading cannot set one. For confidential documents, switch public access off.
 
 ![Create reverse share: settings](images/datei-anfrage.png)
 
