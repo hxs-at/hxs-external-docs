@@ -39,8 +39,10 @@ Welche Modelle und Funktionen bei Ihnen freigeschaltet sind, legt Ihr Unternehme
 - Melden Sie sich mit Ihrem **Microsoft-Firmenkonto** an (dasselbe wie für Outlook oder Teams). Ein eigenes Passwort für die Plattform gibt es nicht.
 - Unten im Fenster schreiben Sie Ihre Frage oder Aufgabe und schicken sie mit **Enter** ab. **Umschalt + Enter** macht einen Zeilenumbruch.
 - Links finden Sie Ihre bisherigen Chats. Jeder Chat bekommt automatisch einen Titel.
-- Ebenfalls links: **Bibliothek** (Notizen und gespeicherte Inhalte), **Automatisierungen** und **Kalender** (Abschnitt 8). Diese Seiten öffnen sich als Tab neben dem aktuellen Chat.
-- Sprache der Oberfläche ändern: links unten auf Ihren Namen → **Einstellungen → Allgemein → Sprache**.
+- Über Ihr **Profilbild links unten** erreichen Sie **Bibliothek** (Notizen und gespeicherte Inhalte), **Kalender**, **Automatisierungen** (Abschnitt 8) und die **Einstellungen**. Diese Seiten öffnen sich als Tab neben dem aktuellen Chat. Was Sie oft brauchen, heften Sie mit dem Pin-Symbol, das beim Darauf-Zeigen neben dem Eintrag erscheint, links in die Seitenleiste.
+- Sprache der Oberfläche ändern: links unten auf Ihr Profilbild → **Einstellungen → Allgemein → Sprache**.
+
+![Menü hinter dem Profilbild links unten: Bibliothek, Kalender, Automatisierungen, Einstellungen](images/benutzermenue.png)
 
 ### Zusatzfunktionen am Eingabefeld
 
@@ -97,7 +99,7 @@ Je nach Modell liegen die Preise sehr weit auseinander. Beispiele (Listenpreise 
 |---|---|---|
 | Claude Haiku 5.5 | 0,10 $ | 0,50 $ |
 | GPT-6 Luna | 0,10 $ | 0,50 $ |
-| Gemini 3.8 Flash | 0,75 $ * | 3,75 $ * |
+| Gemini 3.8 Flash | 0,75 $ | 3,75 $ |
 | GPT-6.1 Terra | 1,00 $ | 5,00 $ |
 | Gemini 4 Hydrogen | 1,50 $ | 7,50 $ |
 | Claude Sonnet 5.5 | 2,00 $ | 10,00 $ |
@@ -105,7 +107,6 @@ Je nach Modell liegen die Preise sehr weit auseinander. Beispiele (Listenpreise 
 | Gemini 4 Argon | 4,00 $ | 20,00 $ |
 | Claude Opus 5.5 | 4,00 $ | 20,00 $ |
 
-\* Aktionspreis von Google bis 31.12.2026, danach 1,50 $ / 7,50 $.
 
 Eine Antwort von Claude Opus kostet also rund das 40-Fache derselben Antwort von Claude Haiku. Aktuelle Preise: [Anthropic](https://www.anthropic.com/pricing), [OpenAI](https://openai.com/api/pricing/), [Google](https://ai.google.dev/gemini-api/docs/pricing).
 
@@ -179,7 +180,7 @@ Die Plattform erneuert die Anmeldung von selbst. Werden Sie doch wieder gefragt 
 
 Gut zu wissen:
 
-- **Nur lesen:** Die KI kann keine Mails senden, keine Termine anlegen und keine Dateien ändern.
+- **In der Regel nur lesen:** Die KI liest Mails, Termine und Dateien, sendet aber keine Mails, legt keine Termine an und ändert keine Dateien. Manche Unternehmen schalten auf Wunsch auch das Schreiben frei; dann sagen Sie genau, was die KI senden oder anlegen soll, und prüfen Sie den Entwurf vorher.
 - **Nur Ihr eigenes Postfach**, Ihr Kalender und Ihre Dateien. Freigegebene Postfächer oder Kalender von Kolleginnen und Kollegen erreicht sie nicht.
 - **Dateien finden, nicht lesen:** Die Suche liefert Namen und Ablageorte. Den Inhalt einer Datei holen Sie über die OneDrive-Auswahl in den Chat (Abschnitt 4).
 - **Wenige Ergebnisse anfragen:** Mail-Listen und Dateisuchen sind groß. Eine breite Dateisuche kann eine Minute dauern und deutlich mehr kosten als eine normale Frage.
@@ -218,7 +219,7 @@ Eine Automatisierung schickt einen Prompt zu festen Zeiten an ein Modell, zum Be
 
 **Anlegen:**
 
-1. Links in der Seitenleiste **Automatisierungen** öffnen und oben rechts auf **+** klicken.
+1. Links unten auf Ihr Profilbild klicken, **Automatisierungen** öffnen und oben rechts auf **+** klicken.
 2. **Mit Chat erstellen**: Sie beschreiben in einem Chat, was passieren soll und wie oft ("Schick mir jeden Montag um 8 Uhr einen Wochenrückblick zu …"), und die KI legt die Automatisierung für Sie an.
    **Manuell erstellen**: Sie füllen das Formular selbst aus.
 3. Prüfen Sie die Angaben und speichern Sie.
@@ -262,7 +263,7 @@ Mit der Schaltfläche **▷** (*Jetzt ausführen*) oben rechts probieren Sie ein
 
 ### Kalender
 
-Unter **Kalender** in der Seitenleiste tragen Sie eigene Termine und Erinnerungen ein und können öffentliche Kalender über einen iCal-Link abonnieren (nur lesen). Dieser Kalender ist **nicht** mit Ihrem Outlook-Kalender verbunden; Ihre Outlook-Termine fragen Sie über Microsoft 365 ab (Abschnitt 5).
+Unter **Kalender** (Profilbild links unten) tragen Sie eigene Termine und Erinnerungen ein und können öffentliche Kalender über einen iCal-Link abonnieren (nur lesen). Dieser Kalender ist **nicht** mit Ihrem Outlook-Kalender verbunden; Ihre Outlook-Termine fragen Sie über Microsoft 365 ab (Abschnitt 5).
 
 ## 9. Bilder erstellen und bearbeiten
 
@@ -438,7 +439,7 @@ KI kann sich irren und Fakten erfinden. Prüfen Sie wichtige Aussagen, Zahlen un
 - Ihre Eingaben werden zur Beantwortung an den Anbieter des gewählten Modells übermittelt (z. B. OpenAI, Google, Anthropic). Die Anbieter verwenden diese Daten laut ihren Geschäftsbedingungen für Firmenkunden nicht zum Training ihrer Modelle.
 - Bei Modellen mit **Maskierung** gehen Namen, E-Mail-Adressen und ähnliche Daten nur als Platzhalter an den Anbieter (Abschnitt 15).
 - Modelle mit **(EU)** im Namen werden nur in der EU verarbeitet. Damit ein Chat nicht versehentlich die EU verlässt, lässt er sich nach einem EU-Modell nur mit EU-Modellen fortsetzen. Wählen Sie ein anderes Modell, erscheint die (englische) Meldung *"This chat used … Please start a new chat …"*: Beginnen Sie für dieses Modell einen neuen Chat.
-- **Konnektoren** (Microsoft 365, Jira & Confluence) lesen mit Ihren eigenen Rechten. Was sie finden, geht wie Ihre Nachrichten an den Anbieter des Modells.
+- **Konnektoren** (Microsoft 365, Jira & Confluence) arbeiten mit Ihren eigenen Rechten. Was sie finden, geht wie Ihre Nachrichten an den Anbieter des Modells.
 - **Nicht eingeben:** Passwörter, Zugangsdaten, Kreditkarten- und Bankdaten sowie besondere Kategorien personenbezogener Daten (z. B. Gesundheitsdaten), sofern Ihr Unternehmen das nicht ausdrücklich erlaubt. Das gilt auch bei eingeschalteter Maskierung.
 - Personenbezogene Daten von Kundinnen und Kunden oder Kolleginnen und Kollegen nur, soweit es für die Aufgabe nötig ist. Oft reicht es, Namen zu ersetzen ("Kunde A").
 - Es gelten die internen Richtlinien Ihres Unternehmens zur KI-Nutzung. Im Zweifel fragen Sie Ihre IT oder Ihre Datenschutzbeauftragte bzw. Ihren Datenschutzbeauftragten.
