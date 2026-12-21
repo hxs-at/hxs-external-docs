@@ -39,8 +39,10 @@ Your company decides which models and features are enabled. Some parts of this g
 - Sign in with your **Microsoft work account** (the same one you use for Outlook or Teams). There is no separate password for the platform.
 - Type your question or task at the bottom of the window and send it with **Enter**. **Shift + Enter** starts a new line.
 - Your previous chats are listed on the left. Each chat gets a title automatically.
-- Also on the left: **Library** (notes and saved content), **Automations** and **Calendar** (section 8). These pages open as a tab next to the current chat.
-- To change the interface language: click your name at the bottom left → **Settings → General → Language**.
+- Your **profile picture at the bottom left** gives you **Library** (notes and saved content), **Calendar**, **Automations** (section 8) and **Settings**. These pages open as a tab next to the current chat. To pin one you use often to the sidebar on the left, click the pin icon that appears next to it when you point at it.
+- To change the interface language: click your profile picture at the bottom left → **Settings → General → Language**.
+
+![Menu behind the profile picture at the bottom left: library, calendar, automations, settings](images/benutzermenue.png)
 
 ### Extra functions at the input field
 
@@ -97,7 +99,7 @@ Prices vary widely between models. Examples (list prices in US dollars per **1 m
 |---|---|---|
 | Claude Haiku 5.5 | $0.10 | $0.50 |
 | GPT-6 Luna | $0.10 | $0.50 |
-| Gemini 3.8 Flash | $0.75 * | $3.75 * |
+| Gemini 3.8 Flash | $0.75 | $3.75 |
 | GPT-6.1 Terra | $1.00 | $5.00 |
 | Gemini 4 Hydrogen | $1.50 | $7.50 |
 | Claude Sonnet 5.5 | $2.00 | $10.00 |
@@ -105,7 +107,6 @@ Prices vary widely between models. Examples (list prices in US dollars per **1 m
 | Gemini 4 Argon | $4.00 | $20.00 |
 | Claude Opus 5.5 | $4.00 | $20.00 |
 
-\* Google's promotional price until 31 December 2026, then $1.50 / $7.50.
 
 So an answer from Claude Opus costs about 40 times as much as the same answer from Claude Haiku. Current prices: [Anthropic](https://www.anthropic.com/pricing), [OpenAI](https://openai.com/api/pricing/), [Google](https://ai.google.dev/gemini-api/docs/pricing).
 
@@ -179,7 +180,7 @@ The platform renews the sign-in by itself. If you are asked again (e.g. after a 
 
 Good to know:
 
-- **Read-only:** the AI cannot send mail, create appointments or change files.
+- **Usually read-only:** the AI reads mail, appointments and files, but does not send mail, create appointments or change files. Some companies also enable writing on request; then say exactly what the AI should send or create, and check the draft first.
 - **Only your own mailbox**, calendar and files. It cannot reach shared mailboxes or colleagues' calendars.
 - **Finds files, does not read them:** the search returns names and locations. To bring a file's content into the chat, use the OneDrive selection (section 4).
 - **Ask for few results:** mail lists and file searches are large. A broad file search can take a minute and cost much more than a normal question.
@@ -218,7 +219,7 @@ An automation sends a prompt to a model at fixed times, for example every Monday
 
 **Creating one:**
 
-1. Open **Automations** in the sidebar on the left and click **+** at the top right.
+1. Click your profile picture at the bottom left, open **Automations** and click **+** at the top right.
 2. **Create with chat**: you describe in a chat what should happen and how often ("Send me a weekly review every Monday at 8 am about …"), and the AI sets up the automation for you.
    **Create manually**: you fill in the form yourself.
 3. Check the details and save.
@@ -262,7 +263,7 @@ The **▷** button (*Run now*) at the top right tries an automation straight awa
 
 ### Calendar
 
-Under **Calendar** in the sidebar you enter your own appointments and reminders and can subscribe to public calendars through an iCal link (read-only). This calendar is **not** connected to your Outlook calendar; you look up your Outlook appointments through Microsoft 365 (section 5).
+Under **Calendar** (profile picture at the bottom left) you enter your own appointments and reminders and can subscribe to public calendars through an iCal link (read-only). This calendar is **not** connected to your Outlook calendar; you look up your Outlook appointments through Microsoft 365 (section 5).
 
 ## 9. Creating and editing images
 
@@ -438,7 +439,7 @@ AI can be wrong and make up facts. Check important statements, figures and quote
 - To answer, your input is sent to the provider of the model you chose (e.g. OpenAI, Google, Anthropic). According to their terms for business customers, the providers do not use this data to train their models.
 - With models that use **masking**, names, e-mail addresses and similar data reach the provider only as placeholders (section 15).
 - Models with **(EU)** in their name are processed only in the EU. So that a chat does not leave the EU by mistake, a chat that used an EU model can only continue with EU models. If you choose another model, the message *"This chat used … Please start a new chat …"* appears: start a new chat for that model.
-- **Connectors** (Microsoft 365, Jira & Confluence) read with your own rights. What they find goes to the model's provider like your messages.
+- **Connectors** (Microsoft 365, Jira & Confluence) work with your own rights. What they find goes to the model's provider like your messages.
 - **Do not enter:** passwords, credentials, credit card and bank details, or special categories of personal data (e.g. health data), unless your company explicitly allows it. This also applies when masking is on.
 - Personal data of customers or colleagues only as far as the task needs it. Often it is enough to replace names ("Customer A").
 - Your company's internal policies on using AI apply. If in doubt, ask your IT department or your data protection officer.
