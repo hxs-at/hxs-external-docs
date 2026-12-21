@@ -79,6 +79,8 @@ You choose the model **on the right of the input field** (it shows the name of t
 
 The most capable models are usually enabled only for **power users**. Your company decides who they are.
 
+**Order:** in the model selection and in the sidebar, the models are grouped by provider (Claude, Gemini, GPT) and, within a provider, run from **low-cost and fast** to **expensive and most capable**, e.g. Claude Haiku → Sonnet → Opus or GPT-6 Luna → GPT-6.1 Terra → GPT-6.2 Sol. The further down a model is within its provider, the stronger and more expensive it is. Your company's own assistants come at the end of the list.
+
 Models with **(EU)** in their name are processed only in data centres in the EU (if your company has such models). A chat started with an EU model can only be continued with EU models (see section 19).
 
 ![Model selection in the input field](images/modellauswahl.png)

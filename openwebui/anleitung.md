@@ -79,6 +79,8 @@ Das Modell wählen Sie **rechts im Eingabefeld** (dort steht der Name des aktuel
 
 Die besonders leistungsfähigen Modelle sind meist nur für **Power-User** freigeschaltet. Wer das ist, legt Ihr Unternehmen fest.
 
+**Reihenfolge:** In der Modellauswahl und in der Seitenleiste stehen die Modelle nach Anbieter geordnet (Claude, Gemini, GPT) und innerhalb eines Anbieters von **günstig und schnell** zu **teuer und leistungsfähig**, z. B. Claude Haiku → Sonnet → Opus oder GPT-6 Luna → GPT-6.1 Terra → GPT-6.2 Sol. Je weiter unten ein Modell bei seinem Anbieter steht, desto stärker und teurer ist es. Eigene Assistenten Ihres Unternehmens stehen am Ende der Liste.
+
 Modelle mit **(EU)** im Namen werden nur in Rechenzentren in der EU verarbeitet (falls Ihr Unternehmen solche Modelle hat). Ein Chat, der mit einem EU-Modell begonnen wurde, lässt sich nur mit EU-Modellen fortsetzen (siehe Abschnitt 19).
 
 ![Modellauswahl im Eingabefeld](images/modellauswahl.png)
