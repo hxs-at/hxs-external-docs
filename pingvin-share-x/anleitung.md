@@ -50,7 +50,7 @@ Nach **Teilen** öffnet sich das Fenster **Erstelle Freigabe**:
 - **Verknüpfen**: das Ende des Links. Es wird zufällig erzeugt und sollte so bleiben, damit niemand den Link erraten kann.
 - **Gültig bis**: wie lange der Link funktioniert (Abschnitt 4).
 - **Name und Beschreibung**: ein Name für die Freigabe und ein Hinweis, den die Empfänger über den Dateien sehen (z. B. "Unterlagen zum Termin am 15.").
-- **E-Mail-Empfänger**: Adressen eintragen, an die das Fileshare den Link per E-Mail schickt. Sie können das Feld auch leer lassen und den Link selbst weitergeben.
+- **E-Mail-Empfänger**: Adressen eintragen, an die das Fileshare den Link per E-Mail schickt. Sie können das Feld auch leer lassen und den Link selbst weitergeben. Ein Passwort steht nie in dieser E-Mail (Abschnitt 4). **Zugriff nur auf diese Empfänger beschränken** nur für Empfänger einschalten, die sich am Fileshare anmelden können (Kolleginnen und Kollegen aus Ihrem Unternehmen): Sie müssen sich dann anmelden. Externe Empfänger haben kein Konto und könnten die Freigabe nicht öffnen.
 - **Sicherheitseinstellungen**: Passwort und maximale Aufrufe (Abschnitt 4).
 
 Mit **Teilen** unten werden die Dateien hochgeladen. Bei großen Dateien sehen Sie den Fortschritt in der Liste; lassen Sie das Fenster offen, bis der Upload fertig ist.
@@ -64,7 +64,7 @@ Danach erscheint **Freigabe bereit** mit dem Link. Über die Symbole rechts im F
 ![Erstelle Freigabe mit den Sicherheitseinstellungen](images/freigabe-erstellen.png)
 
 - **Gültig bis**: Zahl und Einheit (Minuten, Stunden, Tage, Wochen, Monate). Darunter steht das genaue Ablaufdatum. Nach Ablauf funktioniert der Link nicht mehr und die Dateien werden gelöscht. Die längste mögliche Dauer legt Ihr Unternehmen fest.
-- **Passwortschutz**: Mit einem Passwort sieht nur, wer Link **und** Passwort hat, die Dateien. **Generieren** erzeugt ein sicheres Passwort. Schicken Sie das Passwort auf einem anderen Weg als den Link, z. B. per SMS oder Telefon.
+- **Passwortschutz**: Mit einem Passwort sieht nur, wer Link **und** Passwort hat, die Dateien. **Generieren** erzeugt ein sicheres Passwort. Das Passwort steht nicht in der E-Mail an die Empfänger. Schicken Sie es auf einem anderen Weg als den Link, z. B. per SMS oder Telefon.
 - **Maximale Aufrufe**: Nach so vielen Aufrufen funktioniert der Link nicht mehr. Leer lassen heißt unbegrenzt.
 
 Für vertrauliche Unterlagen: kurze Gültigkeit und ein Passwort.
@@ -100,8 +100,11 @@ Soll Ihnen jemand Dateien schicken, etwa ein Kunde Fotos oder Unterlagen, erstel
 1. **Ketten-Symbol** rechts oben → **Datei Anfrage** → **Erstellen**.
 2. Gültigkeit, **Maximale Freigabegröße** und **Maximale Nutzungen** (wie oft der Link zum Hochladen verwendet werden darf) festlegen.
 3. **E-Mail Benachrichtigungen senden** einschalten, wenn Sie eine E-Mail bekommen möchten, sobald etwas hochgeladen wurde.
-4. **Öffentlicher Zugriff** ausschalten, wenn nur Sie und die hochladende Person die Dateien sehen sollen.
-5. **Erstellen** und den Link an die Person schicken. Sie braucht kein Konto.
+4. **Einfacher Modus**: Die hochladende Person gibt nur einen Namen und eine Beschreibung an. Ohne einfachen Modus kann sie wie bei einer normalen Freigabe auch Gültigkeit, Passwort und E-Mail-Empfänger festlegen.
+5. **Öffentlicher Zugriff** ausschalten, wenn nur Sie und die hochladende Person die Dateien sehen sollen.
+6. **Erstellen** und den Link an die Person schicken. Sie braucht kein Konto.
+
+**Achtung:** Einfacher Modus **und** öffentlicher Zugriff zusammen ergeben eine Freigabe, die jede Person mit dem Link öffnen kann, ohne Passwort, weil die hochladende Person keines setzen kann. Für vertrauliche Unterlagen schalten Sie den öffentlichen Zugriff aus.
 
 ![Externe Freigabe erstellen: Einstellungen einer Datei-Anfrage](images/datei-anfrage.png)
 
