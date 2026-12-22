@@ -71,11 +71,11 @@ Sie können zwischen Modellen verschiedener Anbieter wählen (z. B. OpenAI, Goog
 
 ## 2. Das richtige Modell wählen
 
-Das Modell wählen Sie **rechts im Eingabefeld** (dort steht der Name des aktuellen Modells). Ein Modell ist voreingestellt, die wichtigsten sind zusätzlich links in der Seitenleiste angeheftet. Die genaue Auswahl ändert sich laufend, weil die Anbieter neue Modelle veröffentlichen. Als Faustregel:
+Das Modell wählen Sie **rechts im Eingabefeld** (dort steht der Name des aktuellen Modells). Ein Modell ist voreingestellt (meist GPT-6.1 Terra), die wichtigsten sind zusätzlich links in der Seitenleiste angeheftet. Die genaue Auswahl ändert sich laufend, weil die Anbieter neue Modelle veröffentlichen. Als Faustregel:
 
 | Art von Modell | Erkennbar an | Gut für |
 |---|---|---|
-| **Schnell und günstig** | Namen wie *Flash*, *Luna*, *Haiku* | Alltagsfragen, kurze Texte, Zusammenfassungen, Übersetzungen |
+| **Schnell und günstig** | Namen wie *Flash-Lite*, *Luna*, *Haiku* | Alltagsfragen, kurze Texte, Zusammenfassungen, Übersetzungen |
 | **Stark / Allround** | Namen wie *Terra*, *Hydrogen*, *Sonnet* | Längere Texte, Analysen, anspruchsvolle Formulierungen, Code, Arbeit mit Werkzeugen |
 | **Besonders leistungsfähig** | Namen wie *Sol*, *Argon*, *Opus* | Schwierige Aufgaben, lange Dokumente, mehrstufiges Denken. Langsamer und teurer |
 
@@ -93,13 +93,13 @@ Die kurze Beschreibung beim Modell (Info-Symbol) hilft bei der Auswahl. Starten 
 
 Die Anbieter rechnen nach **Tokens** ab. Ein Token ist ein Wortteil; eine Seite Text sind grob 500 bis 800 Tokens. Bezahlt wird für alles, was an das Modell geht (Ihre Frage, der bisherige Chatverlauf, angehängte Dateien, Suchergebnisse aus dem Web, Ergebnisse von Werkzeugen), und für alles, was zurückkommt (die Antwort, bei "denkenden" Modellen auch das Nachdenken). Antworten sind pro Token deutlich teurer als Eingaben. Unter jeder Antwort zeigt die Plattform, wie viele Tokens sie gebraucht hat (Abschnitt 16).
 
-Je nach Modell liegen die Preise sehr weit auseinander. Beispiele (Listenpreise in US-Dollar pro **1 Million Tokens**, Stand Dezember 2026, ohne Gewähr):
+Je nach Modell liegen die Preise sehr weit auseinander. Beispiele (Listenpreise in US-Dollar pro **1 Million Tokens**, Stand 22. Dezember 2026, ohne Gewähr):
 
 | Modell | Eingabe | Antwort |
 |---|---|---|
 | Claude Haiku 5.5 | 0,10 $ | 0,50 $ |
 | GPT-6 Luna | 0,10 $ | 0,50 $ |
-| Gemini 3.8 Flash | 0,75 $ | 3,75 $ |
+| Gemini 3.5 Flash-Lite | 0,30 $ | 2,50 $ |
 | GPT-6.1 Terra | 1,00 $ | 5,00 $ |
 | Gemini 4 Hydrogen | 1,50 $ | 7,50 $ |
 | Claude Sonnet 5.5 | 2,00 $ | 10,00 $ |

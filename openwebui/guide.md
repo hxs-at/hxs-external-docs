@@ -71,11 +71,11 @@ You can choose between models from different providers (e.g. OpenAI, Google, Ant
 
 ## 2. Choosing the right model
 
-You choose the model **on the right of the input field** (it shows the name of the current model). One model is preset, and the most important ones are also pinned in the sidebar on the left. The exact choice changes all the time as providers release new models. As a rule of thumb:
+You choose the model **on the right of the input field** (it shows the name of the current model). One model is preset (usually GPT-6.1 Terra), and the most important ones are also pinned in the sidebar on the left. The exact choice changes all the time as providers release new models. As a rule of thumb:
 
 | Kind of model | Recognisable by | Good for |
 |---|---|---|
-| **Fast and low-cost** | names like *Flash*, *Luna*, *Haiku* | everyday questions, short texts, summaries, translations |
+| **Fast and low-cost** | names like *Flash-Lite*, *Luna*, *Haiku* | everyday questions, short texts, summaries, translations |
 | **Strong / all-round** | names like *Terra*, *Hydrogen*, *Sonnet* | longer texts, analyses, demanding wording, code, work with tools |
 | **Most capable** | names like *Sol*, *Argon*, *Opus* | difficult tasks, long documents, multi-step reasoning. Slower and more expensive |
 
@@ -93,13 +93,13 @@ The short description of each model (info icon) helps you choose. Start with the
 
 Providers charge by **tokens**. A token is part of a word; a page of text is roughly 500 to 800 tokens. You pay for everything sent to the model (your question, the chat so far, attached files, search results from the web, tool results) and for everything that comes back (the answer and, for "thinking" models, the thinking as well). Answers cost much more per token than input. Below every answer the platform shows how many tokens it used (section 16).
 
-Prices vary widely between models. Examples (list prices in US dollars per **1 million tokens**, as of December 2026, without guarantee):
+Prices vary widely between models. Examples (list prices in US dollars per **1 million tokens**, as of 22 December 2026, without guarantee):
 
 | Model | Input | Answer |
 |---|---|---|
 | Claude Haiku 5.5 | $0.10 | $0.50 |
 | GPT-6 Luna | $0.10 | $0.50 |
-| Gemini 3.8 Flash | $0.75 | $3.75 |
+| Gemini 3.5 Flash-Lite | $0.30 | $2.50 |
 | GPT-6.1 Terra | $1.00 | $5.00 |
 | Gemini 4 Hydrogen | $1.50 | $7.50 |
 | Claude Sonnet 5.5 | $2.00 | $10.00 |
